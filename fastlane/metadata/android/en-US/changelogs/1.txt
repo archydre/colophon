@@ -1,0 +1,1 @@
+First release: PDF, EPUB, MOBI and AZW3 input; EPUB, AZW3, KEPUB, advanced EPUB and typeset PDF output; sending books to an e-reader over Wi-Fi.

@@ -1,0 +1,27 @@
+# Gradle / Kotlin / Android
+.gradle/
+.kotlin/
+build/
+local.properties
+*.iml
+.idea/
+captures/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Colophon output
+out/
+
+# Python reference implementation (legacy/python)
+__pycache__/
+*.py[oc]
+.venv/
+.pytest_cache/
+dist/
+*.egg-info
+legacy/python/bench/corpus/
+legacy/python/bench/cache/
+legacy/python/bench/results/
+*.hprof

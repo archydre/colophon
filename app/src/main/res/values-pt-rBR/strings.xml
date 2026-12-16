@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tagline">Transforme qualquer PDF ou ebook num livro bem-feito.</string>
+    <string name="choose_book">Escolher um livro</string>
+    <string name="choose_hint">PDF, EPUB, MOBI ou AZW3, sem DRM</string>
+    <string name="title">Título</string>
+    <string name="author">Autor</string>
+    <string name="optional_hint">Deixe em branco para detectar</string>
+    <string name="formats">Formatos</string>
+    <string name="fmt_epub">EPUB</string>
+    <string name="fmt_azw3">Kindle (AZW3)</string>
+    <string name="fmt_kepub">Kobo (KEPUB)</string>
+    <string name="fmt_pdf">PDF para ler ou imprimir</string>
+    <string name="fmt_advanced">EPUB avançado (EPUB 3)</string>
+    <string name="public_domain">Obra em domínio público</string>
+    <string name="convert">Converter</string>
+    <string name="cancel">Cancelar</string>
+    <string name="converting">Convertendo…</string>
+    <string name="done">Pronto: %1$s</string>
+    <string name="error">Não foi possível converter: %1$s</string>
+    <string name="drm">Este livro tem DRM. O Colophon só converte livros sem DRM.</string>
+    <string name="library">Biblioteca</string>
+    <string name="library_empty">Os livros convertidos aparecem aqui.</string>
+    <string name="open">Abrir</string>
+    <string name="share">Compartilhar</string>
+    <string name="save">Salvar</string>
+    <string name="delete">Apagar</string>
+    <string name="delete_confirm">Apagar “%1$s” e seus arquivos?</string>
+    <string name="report">Relatório</string>
+    <string name="close">Fechar</string>
+    <string name="saved">Salvo</string>
+    <string name="no_app">Nenhum app deste celular abre este arquivo.</string>
+    <string name="wifi_title">Enviar para o e-reader pelo Wi-Fi</string>
+    <string name="wifi_off">Ligue e abra o endereço abaixo no navegador do e-reader. No Kindle: Menu → Navegador experimental.</string>
+    <string name="wifi_on">No Kindle (ou Kobo), na mesma rede Wi-Fi, abra:</string>
+    <string name="wifi_keep">Deixe o Colophon aberto enquanto o e-reader baixa.</string>
+    <string name="wifi_failed">Não foi possível iniciar o servidor: %1$s</string>
+    <string name="server_heading">Livros</string>
+    <string name="server_empty">Nenhum livro ainda. Converta um no Colophon primeiro.</string>
+    <string name="server_hint">No Kindle, escolha o arquivo AZW3; no Kobo, o KEPUB.</string>
+    <string name="about">Sobre</string>
+    <string name="support_colophon">Apoiar no Buy Me a Coffee</string>
+    <string name="no_web_browser">Nenhum navegador disponível para abrir a página de apoio.</string>
+    <string name="about_text">O Colophon é software livre (GPL-3.0-or-later). Funciona offline e não coleta dados. Fontes: Gentium Book Plus, League Spartan e Sorts Mill Goudy (SIL Open Font License). Padrões de hifenização do hyph-utf8.</string>
+</resources>

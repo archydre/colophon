@@ -1,0 +1,1 @@
+Primeira versão: entrada em PDF, EPUB, MOBI e AZW3; saída em EPUB, AZW3, KEPUB, EPUB avançado e PDF tipografado; envio para o e-reader pelo Wi-Fi.

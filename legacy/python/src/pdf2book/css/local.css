@@ -1,0 +1,26 @@
+@charset "utf-8";
+@namespace epub "http://www.idpf.org/2007/ops";
+
+/* Estilos específicos deste livro (gerado pelo pdf2book). Edite à vontade. */
+
+section[epub|type~="part"] > hgroup,
+section[epub|type~="part"] > h2{
+	margin-top: 30vh;
+}
+
+section[epub|type~="epigraph"]{
+	margin: 30vh auto 0;
+	max-width: 30em;
+}
+
+section[epub|type~="dedication"] p{
+	font-style: italic;
+	margin-top: 30vh;
+	text-align: center;
+	text-indent: 0;
+}
+
+h3[epub|type~="bridgehead"]{
+	font-size: 1em;
+	margin: 2em 0 1em;
+}

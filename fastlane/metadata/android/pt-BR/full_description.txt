@@ -1,0 +1,16 @@
+<p>O Colophon pega um PDF, EPUB, MOBI ou AZW3 e o reconstrói como um ebook bem-feito, seguindo as convenções do <a href="https://standardebooks.org">Standard Ebooks</a>: estrutura limpa, capítulos e sumário de verdade, aspas e travessões tipográficos, notas ligadas nos dois sentidos e uma capa gerada.</p>
+
+<p>Ele descobre do que o livro é feito: remove cabeçalhos e números de página, junta palavras hifenizadas entre linhas, detecta capítulos e partes (pelos marcadores do PDF ou pelo layout), transforma notas de rodapé em notas finais e preserva quebras de cena, citações, versos e ilustrações.</p>
+
+<p><b>Formatos gerados</b></p>
+<ul>
+<li>EPUB, para a maioria dos apps de leitura</li>
+<li>AZW3, para Kindle</li>
+<li>KEPUB, para Kobo (com estatísticas de leitura)</li>
+<li>EPUB 3 avançado</li>
+<li>Um PDF novo, tipografado: texto justificado e hifenizado, sumário com páginas, capítulos em página ímpar, cabeçalhos correntes</li>
+</ul>
+
+<p><b>Envie para o e-reader pelo Wi-Fi.</b> Ligue o servidor local e abra o endereço mostrado no navegador do Kindle (ou do Kobo) para baixar os livros direto no aparelho, sem cabo nem e-mail.</p>
+
+<p>Tudo acontece no celular: o Colophon funciona offline e não coleta dados. O servidor local só roda quando você o liga, e só na sua rede. Livros com DRM não são suportados.</p>

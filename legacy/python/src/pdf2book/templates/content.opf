@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="se: https://standardebooks.org/vocab/1.0" unique-identifier="uid" version="3.0" xml:lang="{{ book.lang }}">
+	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+		<dc:identifier id="uid">{{ uid }}</dc:identifier>
+		<dc:date>{{ now }}</dc:date>
+		<meta property="dcterms:modified">{{ now }}</meta>
+		<dc:rights>{{ rights }}</dc:rights>
+{%- if book.publisher %}
+		<dc:publisher id="publisher">{{ book.publisher | e }}</dc:publisher>
+		<meta property="file-as" refines="#publisher">{{ book.publisher | e }}</meta>
+		<meta property="role" refines="#publisher" scheme="marc:relators">pbl</meta>
+{%- endif %}
+		<meta property="schema:accessMode">textual</meta>
+{%- if has_images %}
+		<meta property="schema:accessMode">visual</meta>
+{%- endif %}
+		<meta property="schema:accessModeSufficient">textual</meta>
+		<meta property="schema:accessibilityFeature">displayTransformability</meta>
+		<meta property="schema:accessibilityFeature">readingOrder</meta>
+		<meta property="schema:accessibilityFeature">structuralNavigation</meta>
+		<meta property="schema:accessibilityFeature">tableOfContents</meta>
+		<meta property="schema:accessibilityFeature">unlocked</meta>
+		<meta property="schema:accessibilityHazard">none</meta>
+		<meta property="schema:accessibilitySummary">This publication uses semantic markup, a navigable table of contents, and reflowable text.</meta>
+		<dc:title id="title">{{ title }}</dc:title>
+		<meta property="file-as" refines="#title">{{ title_file_as }}</meta>
+		<meta property="title-type" refines="#title">main</meta>
+{%- if book.subtitle %}
+		<dc:title id="subtitle">{{ subtitle }}</dc:title>
+		<meta property="title-type" refines="#subtitle">subtitle</meta>
+{%- endif %}
+{%- for s in book.subjects %}
+		<dc:subject id="subject-{{ loop.index }}">{{ s | e }}</dc:subject>
+{%- endfor %}
+{%- if book.description %}
+		<dc:description>{{ book.description | e }}</dc:description>
+{%- endif %}
+		<dc:language>{{ book.lang }}</dc:language>
+		<dc:source>{{ book.source | e }}</dc:source>
+		<dc:creator id="author">{{ author }}</dc:creator>
+		<meta property="file-as" refines="#author">{{ author_file_as }}</meta>
+		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
+		<dc:contributor id="producer">pdf2book</dc:contributor>
+		<meta property="role" refines="#producer" scheme="marc:relators">bkp</meta>
+{%- if compat %}
+		<meta content="cover.jpg" name="cover"/>
+{%- endif %}
+	</metadata>
+	<manifest>
+{%- for item in manifest %}
+		<item href="{{ item.href }}" id="{{ item.id }}" media-type="{{ item.media_type }}"{% if item.properties %} properties="{{ item.properties }}"{% endif %}/>
+{%- endfor %}
+	</manifest>
+	<spine{% if ncx %} toc="ncx"{% endif %}>
+{%- for idref in spine %}
+		<itemref idref="{{ idref }}"/>
+{%- endfor %}
+	</spine>
+{%- if compat %}
+	<guide>
+		<reference href="text/titlepage.xhtml" title="Titlepage" type="title-page"/>
+		<reference href="{{ first_body }}" title="Text" type="text"/>
+	</guide>
+{%- endif %}
+</package>

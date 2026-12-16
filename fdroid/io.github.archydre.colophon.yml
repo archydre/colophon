@@ -1,0 +1,26 @@
+# Draft recipe for fdroiddata (metadata/io.github.archydre.colophon.yml).
+# Submit it as a merge request to https://gitlab.com/fdroid/fdroiddata after the first tagged release.
+Categories:
+  - Reading
+License: GPL-3.0-or-later
+AuthorName: archydre
+SourceCode: https://github.com/archydre/colophon
+IssueTracker: https://github.com/archydre/colophon/issues
+
+AutoName: Colophon
+
+RepoType: git
+Repo: https://github.com/archydre/colophon.git
+
+Builds:
+  - versionName: 0.1.0
+    versionCode: 1
+    commit: v0.1.0
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 0.1.0
+CurrentVersionCode: 1
