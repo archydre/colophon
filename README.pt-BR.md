@@ -6,6 +6,10 @@ O Colophon transforma um **PDF, EPUB, MOBI ou AZW3** num ebook bem-feito, no est
 *Colophon* (colofão) é a nota no fim do livro que conta como ele foi feito: as fontes, o papel, a
 gráfica. O Standard Ebooks põe uma em todo livro, e o Colophon também.
 
+![The Machine Stops (E. M. Forster, 1909, domínio público) reconstruído com o Colophon: capa gerada, sumário, abertura de capítulo e página tipografada](docs/images/machine-stops-showcase.png)
+
+![Antes e depois na fixture de exemplo do repositório (novel.pdf): PDF de origem vs. PDF tipografado pelo Colophon](docs/images/before-after.png)
+
 Ele descobre do que o livro é feito. Remove cabeçalhos e números de página, junta palavras
 hifenizadas entre linhas e encontra capítulos e partes pelos marcadores do PDF ou pelo layout. As
 notas de rodapé viram notas finais ligadas nos dois sentidos, e quebras de cena, citações, versos e

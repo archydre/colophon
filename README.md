@@ -6,6 +6,10 @@ Colophon turns a **PDF, EPUB, MOBI or AZW3** into a carefully made ebook in the 
 A *colophon* is the note at the end of a book that tells how it was made: the typefaces, the paper,
 the printer. Standard Ebooks puts one in every book, and so does Colophon.
 
+![The Machine Stops (E. M. Forster, 1909, public domain) rebuilt with Colophon: generated cover, table of contents, chapter opening, and typeset page](docs/images/machine-stops-showcase.png)
+
+![Before and after on the repository's sample fixture (novel.pdf): source PDF vs. Colophon typeset PDF](docs/images/before-after.png)
+
 It works out what the book is made of. Running heads and page numbers are dropped, words hyphenated
 across lines are joined, and chapters and parts are found from the PDF's bookmarks or its layout.
 Footnotes become endnotes linked both ways, and scene breaks, block quotes, verse and illustrations
